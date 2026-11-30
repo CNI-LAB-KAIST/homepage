@@ -136,3 +136,66 @@ document.addEventListener('dragstart', function (e) {
   var img = e.target && e.target.closest ? e.target.closest('img') : null;
   if (img) e.preventDefault();
 });
+
+/* news: 사진을 누르면 크게 보기 */
+(function () {
+  var thumbs = document.querySelectorAll('.news-thumb.has-img');
+  if (!thumbs.length) return;
+
+  var box = document.createElement('div');
+  box.className = 'lb';
+  box.setAttribute('role', 'dialog');
+  box.setAttribute('aria-modal', 'true');
+  box.innerHTML =
+    '<button type="button" class="lb-close" aria-label="Close">&times;</button>' +
+    '<button type="button" class="lb-nav lb-prev" aria-label="Previous photo">' +
+      '<svg aria-hidden="true" viewBox="0 0 18 18"><path d="M11 3.5 5.5 9l5.5 5.5"/></svg></button>' +
+    '<img alt="">' +
+    '<button type="button" class="lb-nav lb-next" aria-label="Next photo">' +
+      '<svg aria-hidden="true" viewBox="0 0 18 18"><path d="M7 3.5 12.5 9 7 14.5"/></svg></button>' +
+    '<div class="lb-cap"></div>';
+  document.body.appendChild(box);
+
+  var pic = box.querySelector('img'),
+      cap = box.querySelector('.lb-cap'),
+      group = [], at = 0, opener = null;
+
+  function show(n) {
+    at = (n + group.length) % group.length;
+    pic.src = group[at].src;
+    pic.alt = group[at].alt || '';
+    cap.textContent = group[at].alt || '';
+    box.classList.toggle('has-pair', group.length > 1);
+  }
+  function open(img) {
+    group = [].slice.call(img.closest('.news-thumb').querySelectorAll('img'));
+    opener = img;
+    show(group.indexOf(img));
+    box.classList.add('is-on');
+    document.body.style.overflow = 'hidden';
+    box.querySelector('.lb-close').focus();
+  }
+  function close() {
+    box.classList.remove('is-on');
+    document.body.style.overflow = '';
+    pic.removeAttribute('src');
+    if (opener) opener.focus();
+  }
+
+  Array.prototype.forEach.call(thumbs, function (t) {
+    t.addEventListener('click', function (e) {
+      if (e.target.tagName === 'IMG') open(e.target);
+    });
+  });
+  box.addEventListener('click', function (e) {
+    if (e.target === box || e.target.classList.contains('lb-close')) close();
+    else if (e.target.closest('.lb-prev')) show(at - 1);
+    else if (e.target.closest('.lb-next')) show(at + 1);
+  });
+  document.addEventListener('keydown', function (e) {
+    if (!box.classList.contains('is-on')) return;
+    if (e.key === 'Escape') close();
+    else if (e.key === 'ArrowLeft') show(at - 1);
+    else if (e.key === 'ArrowRight') show(at + 1);
+  });
+})();
