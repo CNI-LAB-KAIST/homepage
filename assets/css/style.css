@@ -4,10 +4,10 @@
   --navy:#101B43; --navy-800:#16255A; --navy-700:#1B3A73; --blue:#1F5FA8;
   --cerulean:#0C84C0; --sky:#37B8EB; --link:#0A6FA3; --link-dark:#07537A;
   --tint:#E6F2FA; --mist:#F4F7FB; --line:#E1E8F1; --line-strong:#C9D8EA;
-  --ink:#0F1629; --body:#3D4A5C; --muted:#5B6878; --ph:#6B7787; --amber:#E9A23B;
-  --serif:'IBM Plex Sans','IBM Plex Sans KR',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
-  --sans:'IBM Plex Sans','IBM Plex Sans KR',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
-  --mono:'IBM Plex Sans','IBM Plex Sans KR',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  --ink:#0F1629; --body:#1B2534; --muted:#36404F; --ph:#6B7787; --amber:#E9A23B;
+  --serif:'Source Sans 3','IBM Plex Sans KR',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  --sans:'Source Sans 3','IBM Plex Sans KR',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  --mono:'Source Sans 3','IBM Plex Sans KR',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
   --wrap:1220px;
 }
 *,*::before,*::after{box-sizing:border-box}

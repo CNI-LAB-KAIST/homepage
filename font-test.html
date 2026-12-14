@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Font comparison — CNI Lab</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" rel="stylesheet">
+<style>
+  :root{--navy:#101B43;--link:#0A6FA3;--ink:#0F1629;--body:#1B2534;--muted:#36404F;
+        --line:#E1E8F1;--mist:#F4F7FB}
+  *{box-sizing:border-box}
+  body{margin:0;background:#fff;color:var(--ink);font-size:16px;line-height:1.6;
+       font-family:'IBM Plex Sans',sans-serif}
+  .bar{position:sticky;top:0;background:var(--navy);color:#fff;padding:18px 28px;z-index:5}
+  .bar h1{margin:0 0 4px;font-size:19px;font-weight:600}
+  .bar p{margin:0;font-size:13.5px;color:#C3D2E8}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 28px 80px}
+  section{padding:40px 0;border-bottom:1px solid var(--line)}
+  .tag{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;
+       color:#0C84C0;background:#E6F2FA;padding:7px 12px;border-radius:999px;margin-bottom:24px}
+  .tag b{font-weight:700}
+  h2.demo{font-size:40px;font-weight:600;letter-spacing:-.025em;line-height:1.14;margin:0 0 14px}
+  .intro{font-size:17.5px;line-height:1.7;color:var(--body);max-width:760px;margin:0 0 26px}
+  .intro b{font-weight:600;color:var(--navy)}
+  .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start}
+  .card{border:1px solid var(--line);padding:18px 20px}
+  .card h3{margin:0 0 4px;font-size:18px;font-weight:600}
+  .card .deg{font-size:12.5px;line-height:1.45;color:var(--muted);margin:0 0 10px}
+  .card ul{margin:0;padding-left:18px;font-size:14.5px;color:var(--body)}
+  .cite{font-size:14.5px;line-height:1.65;color:var(--body);margin:0 0 12px}
+  .cite b{font-weight:600}
+  .cite .pv{color:var(--muted);font-size:13.5px}
+  .nums{font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
+  .ko{font-size:15px;color:var(--body);margin-top:10px}
+  /* per-section font */
+  .f-plex{font-family:'IBM Plex Sans','IBM Plex Sans KR',sans-serif}
+  .f-inter{font-family:'Inter','Pretendard',sans-serif}
+  .f-pretendard{font-family:'Pretendard',sans-serif}
+  .f-montserrat{font-family:'Montserrat','Pretendard',sans-serif}
+  .f-poppins{font-family:'Poppins','Pretendard',sans-serif}
+  .f-source{font-family:'Source Sans 3','Pretendard',sans-serif}
+</style>
+</head>
+<body>
+<div class="bar">
+  <h1>Font comparison</h1>
+  <p>같은 내용을 여섯 가지 글꼴로 보여줍니다. 가장 자연스러운 것을 골라 알려 주세요.</p>
+</div>
+<div class="wrap">
+
+<section class="f-plex">
+  <span class="tag"><b>A</b> &nbsp;IBM Plex Sans &nbsp;·&nbsp; 현재 사이트 글꼴</span>
+  <h2 class="demo">Cognitive Reserve &amp; Resilience</h2>
+  <p class="intro">Identify what allows some individuals to maintain function despite disease pathology. We quantify <b>cognitive and motor reserve</b> from imaging and genetic data in Alzheimer's and Parkinson's disease.</p>
+  <div class="grid">
+    <div class="card">
+      <h3>Nayoung Ryu</h3>
+      <p class="deg">B.S. Department of Bio and Brain Engineering, KAIST (2024)<br>M.S. Department of Bio and Brain Engineering, KAIST (2026)</p>
+      <ul><li>Human neuroimaging of cognitive decline in neurodegenerative diseases</li><li>Neural basis of cognitive reserve</li></ul>
+    </div>
+    <div>
+      <p class="cite">Chun MY, Yoon YJ, <b>Jeong Y</b>, et al. Hippocampal Perfusion Affects Motor and Cognitive Functions in Parkinson Disease. <span class="pv">Ann Neurol, 2024</span></p>
+      <p class="nums">2026.04.11 &nbsp;·&nbsp; 2021.11.26 &nbsp;·&nbsp; 042-350-4324</p>
+      <p class="ko">한국어가 섞였을 때의 모습입니다. 인지 예비능과 뇌 네트워크.</p>
+    </div>
+  </div>
+</section>
+
+<section class="f-inter">
+  <span class="tag"><b>B</b> &nbsp;Inter</span>
+  <h2 class="demo">Cognitive Reserve &amp; Resilience</h2>
+  <p class="intro">Identify what allows some individuals to maintain function despite disease pathology. We quantify <b>cognitive and motor reserve</b> from imaging and genetic data in Alzheimer's and Parkinson's disease.</p>
+  <div class="grid">
+    <div class="card">
+      <h3>Nayoung Ryu</h3>
+      <p class="deg">B.S. Department of Bio and Brain Engineering, KAIST (2024)<br>M.S. Department of Bio and Brain Engineering, KAIST (2026)</p>
+      <ul><li>Human neuroimaging of cognitive decline in neurodegenerative diseases</li><li>Neural basis of cognitive reserve</li></ul>
+    </div>
+    <div>
+      <p class="cite">Chun MY, Yoon YJ, <b>Jeong Y</b>, et al. Hippocampal Perfusion Affects Motor and Cognitive Functions in Parkinson Disease. <span class="pv">Ann Neurol, 2024</span></p>
+      <p class="nums">2026.04.11 &nbsp;·&nbsp; 2021.11.26 &nbsp;·&nbsp; 042-350-4324</p>
+      <p class="ko">한국어가 섞였을 때의 모습입니다. 인지 예비능과 뇌 네트워크.</p>
+    </div>
+  </div>
+</section>
+
+<section class="f-pretendard">
+  <span class="tag"><b>C</b> &nbsp;Pretendard &nbsp;·&nbsp; 한글 지원이 가장 좋음</span>
+  <h2 class="demo">Cognitive Reserve &amp; Resilience</h2>
+  <p class="intro">Identify what allows some individuals to maintain function despite disease pathology. We quantify <b>cognitive and motor reserve</b> from imaging and genetic data in Alzheimer's and Parkinson's disease.</p>
+  <div class="grid">
+    <div class="card">
+      <h3>Nayoung Ryu</h3>
+      <p class="deg">B.S. Department of Bio and Brain Engineering, KAIST (2024)<br>M.S. Department of Bio and Brain Engineering, KAIST (2026)</p>
+      <ul><li>Human neuroimaging of cognitive decline in neurodegenerative diseases</li><li>Neural basis of cognitive reserve</li></ul>
+    </div>
+    <div>
+      <p class="cite">Chun MY, Yoon YJ, <b>Jeong Y</b>, et al. Hippocampal Perfusion Affects Motor and Cognitive Functions in Parkinson Disease. <span class="pv">Ann Neurol, 2024</span></p>
+      <p class="nums">2026.04.11 &nbsp;·&nbsp; 2021.11.26 &nbsp;·&nbsp; 042-350-4324</p>
+      <p class="ko">한국어가 섞였을 때의 모습입니다. 인지 예비능과 뇌 네트워크.</p>
+    </div>
+  </div>
+</section>
+
+<section class="f-montserrat">
+  <span class="tag"><b>D</b> &nbsp;Montserrat &nbsp;·&nbsp; 첫 번째 예시(B-MIL)와 비슷</span>
+  <h2 class="demo">Cognitive Reserve &amp; Resilience</h2>
+  <p class="intro">Identify what allows some individuals to maintain function despite disease pathology. We quantify <b>cognitive and motor reserve</b> from imaging and genetic data in Alzheimer's and Parkinson's disease.</p>
+  <div class="grid">
+    <div class="card">
+      <h3>Nayoung Ryu</h3>
+      <p class="deg">B.S. Department of Bio and Brain Engineering, KAIST (2024)<br>M.S. Department of Bio and Brain Engineering, KAIST (2026)</p>
+      <ul><li>Human neuroimaging of cognitive decline in neurodegenerative diseases</li><li>Neural basis of cognitive reserve</li></ul>
+    </div>
+    <div>
+      <p class="cite">Chun MY, Yoon YJ, <b>Jeong Y</b>, et al. Hippocampal Perfusion Affects Motor and Cognitive Functions in Parkinson Disease. <span class="pv">Ann Neurol, 2024</span></p>
+      <p class="nums">2026.04.11 &nbsp;·&nbsp; 2021.11.26 &nbsp;·&nbsp; 042-350-4324</p>
+      <p class="ko">한국어가 섞였을 때의 모습입니다. 인지 예비능과 뇌 네트워크.</p>
+    </div>
+  </div>
+</section>
+
+<section class="f-poppins">
+  <span class="tag"><b>E</b> &nbsp;Poppins &nbsp;·&nbsp; 두 번째 예시와 비슷한 둥근 느낌</span>
+  <h2 class="demo">Cognitive Reserve &amp; Resilience</h2>
+  <p class="intro">Identify what allows some individuals to maintain function despite disease pathology. We quantify <b>cognitive and motor reserve</b> from imaging and genetic data in Alzheimer's and Parkinson's disease.</p>
+  <div class="grid">
+    <div class="card">
+      <h3>Nayoung Ryu</h3>
+      <p class="deg">B.S. Department of Bio and Brain Engineering, KAIST (2024)<br>M.S. Department of Bio and Brain Engineering, KAIST (2026)</p>
+      <ul><li>Human neuroimaging of cognitive decline in neurodegenerative diseases</li><li>Neural basis of cognitive reserve</li></ul>
+    </div>
+    <div>
+      <p class="cite">Chun MY, Yoon YJ, <b>Jeong Y</b>, et al. Hippocampal Perfusion Affects Motor and Cognitive Functions in Parkinson Disease. <span class="pv">Ann Neurol, 2024</span></p>
+      <p class="nums">2026.04.11 &nbsp;·&nbsp; 2021.11.26 &nbsp;·&nbsp; 042-350-4324</p>
+      <p class="ko">한국어가 섞였을 때의 모습입니다. 인지 예비능과 뇌 네트워크.</p>
+    </div>
+  </div>
+</section>
+
+<section class="f-source">
+  <span class="tag"><b>F</b> &nbsp;Source Sans 3</span>
+  <h2 class="demo">Cognitive Reserve &amp; Resilience</h2>
+  <p class="intro">Identify what allows some individuals to maintain function despite disease pathology. We quantify <b>cognitive and motor reserve</b> from imaging and genetic data in Alzheimer's and Parkinson's disease.</p>
+  <div class="grid">
+    <div class="card">
+      <h3>Nayoung Ryu</h3>
+      <p class="deg">B.S. Department of Bio and Brain Engineering, KAIST (2024)<br>M.S. Department of Bio and Brain Engineering, KAIST (2026)</p>
+      <ul><li>Human neuroimaging of cognitive decline in neurodegenerative diseases</li><li>Neural basis of cognitive reserve</li></ul>
+    </div>
+    <div>
+      <p class="cite">Chun MY, Yoon YJ, <b>Jeong Y</b>, et al. Hippocampal Perfusion Affects Motor and Cognitive Functions in Parkinson Disease. <span class="pv">Ann Neurol, 2024</span></p>
+      <p class="nums">2026.04.11 &nbsp;·&nbsp; 2021.11.26 &nbsp;·&nbsp; 042-350-4324</p>
+      <p class="ko">한국어가 섞였을 때의 모습입니다. 인지 예비능과 뇌 네트워크.</p>
+    </div>
+  </div>
+</section>
+
+</div>
+</body>
+</html>
